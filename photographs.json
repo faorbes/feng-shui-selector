@@ -37,6 +37,7 @@
     {
       "photo_id": "TRIAL-002",
       "title": "Stillness in Green",
+       "recommendation_text": "",
       "primary_element": "Wood",
       "secondary_element": "Water",
       "feng_shui_score": 9.0,
@@ -66,6 +67,7 @@
     {
       "photo_id": "TRIAL-003",
       "title": "Golden Harmony",
+       "recommendation_text": "",
       "primary_element": "Earth",
       "secondary_element": "Wood",
       "feng_shui_score": 9.0,
@@ -96,6 +98,7 @@
     {
       "photo_id": "TRIAL-004",
       "title": "Dancing Water",
+       "recommendation_text": "",
       "primary_element": "Water",
       "secondary_element": null,
       "feng_shui_score": 8.5,
@@ -125,6 +128,7 @@
     {
       "photo_id": "TRIAL-005",
       "title": "The Architecture of Serenity",
+       "recommendation_text": ".",
       "primary_element": "Metal",
       "secondary_element": "Earth",
       "feng_shui_score": 9.0,
