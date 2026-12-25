@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "data_status": "illustrative trial data; verify classifications and scores against OneNote before publication",
+  "score_scale": "0–10; higher is a stronger match",
+  "photographs": [
+    {
+      "photo_id": "TRIAL-001",
+      "title": "Forest in Gold",
+      "primary_element": "Wood",
+      "secondary_element": "Earth",
+      "feng_shui_score": 9.5,
+      "rooms": {
+        "Living Room": 9,
+        "Home Office": 10,
+        "Boardroom": 8,
+        "Child’s Room / Nursery": 7
+      },
+      "benefits": {
+        "Growth & Renewal": 10,
+        "Wealth & Prosperity": 9,
+        "Focus & Clarity": 8
+      },
+      "atmosphere": [
+        "Uplifting",
+        "Natural",
+        "Inspiring"
+      ],
+      "bagua_areas": [
+        "Wealth",
+        "Family"
+      ],
+      "thumbnail_url": "",
+      "product_url": "",
+      "active": true
+    },
+    {
+      "photo_id": "TRIAL-002",
+      "title": "Stillness in Green",
+      "primary_element": "Wood",
+      "secondary_element": "Water",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Bedroom": 9,
+        "Living Room": 9,
+        "Home Office": 7,
+        "Child’s Room / Nursery": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Balance & Harmony": 9,
+        "Growth & Renewal": 8
+      },
+      "atmosphere": [
+        "Calm",
+        "Restful",
+        "Natural"
+      ],
+      "bagua_areas": [
+        "Family"
+      ],
+      "thumbnail_url": "",
+      "product_url": "",
+      "active": true
+    },
+    {
+      "photo_id": "TRIAL-003",
+      "title": "Golden Harmony",
+      "primary_element": "Earth",
+      "secondary_element": "Wood",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 9,
+        "Bedroom": 9,
+        "Dining Room": 8,
+        "Boardroom": 7
+      },
+      "benefits": {
+        "Stability & Grounding": 10,
+        "Balance & Harmony": 9,
+        "Calm & Relaxation": 9
+      },
+      "atmosphere": [
+        "Warm",
+        "Calm",
+        "Grounding"
+      ],
+      "bagua_areas": [
+        "Relationships",
+        "Health"
+      ],
+      "thumbnail_url": "",
+      "product_url": "",
+      "active": true
+    },
+    {
+      "photo_id": "TRIAL-004",
+      "title": "Dancing Water",
+      "primary_element": "Water",
+      "secondary_element": null,
+      "feng_shui_score": 8.5,
+      "rooms": {
+        "Living Room": 8,
+        "Home Office": 8,
+        "Bathroom": 9,
+        "Boardroom": 7
+      },
+      "benefits": {
+        "Flow & Opportunity": 10,
+        "Creativity & Inspiration": 9,
+        "Calm & Relaxation": 7
+      },
+      "atmosphere": [
+        "Flowing",
+        "Refreshing",
+        "Dynamic"
+      ],
+      "bagua_areas": [
+        "Career"
+      ],
+      "thumbnail_url": "",
+      "product_url": "",
+      "active": true
+    },
+    {
+      "photo_id": "TRIAL-005",
+      "title": "The Architecture of Serenity",
+      "primary_element": "Metal",
+      "secondary_element": "Earth",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Home Office": 10,
+        "Boardroom": 9,
+        "Living Room": 8,
+        "Bedroom": 7
+      },
+      "benefits": {
+        "Focus & Clarity": 10,
+        "Balance & Harmony": 9,
+        "Stability & Grounding": 8
+      },
+      "atmosphere": [
+        "Serene",
+        "Ordered",
+        "Calm"
+      ],
+      "bagua_areas": [
+        "Helpful People",
+        "Creativity"
+      ],
+      "thumbnail_url": "",
+      "product_url": "",
+      "active": true
+    }
+  ]
+}
