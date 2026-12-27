@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "data_status": "Agreed editorial selector scores; SS013 thumbnail awaits verification.",
-  "score_scale": "1–10; higher is a stronger match",
+  "data_status": "OneNote-derived editorial assessments. Some classifications and URLs require later confirmation.",
+  "score_scale": "1-10; higher is a stronger match",
   "photographs": [
     {
       "photo_id": "AB025",
@@ -1319,8 +1319,263 @@
         "Southeast",
         "East"
       ],
-      "thumbnail_url": "",
+      "thumbnail_url": "To confirm - supplied URL belongs to SR023 Saltire at Sunset",
       "product_url": "https://fotosbyfaj.com/store/p/evening-silence-carsaig-bay",
+      "active": true
+    },
+    {
+      "photo_id": "SS023",
+      "title": "Saltire at Sunset",
+      "recommendation_text": "Saltire at Sunset captures the peaceful beauty of sheltered boats resting upon golden waters beneath the fading warmth of a Scottish sunset. Combining the tranquillity of Water with the gentle vitality of Fire, it evokes emotional balance, quiet confidence and optimism in living rooms, bedrooms and studies.",
+      "primary_element": "Water",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 9,
+        "Kitchen": 7,
+        "Bedroom": 9,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 9,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 9,
+        "Office": 8,
+        "Boardroom": 8,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 8,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 10,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Inspiring",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding",
+        "Ordered"
+      ],
+      "bagua_areas": [
+        "North (career/life direction)"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/c6f6a399-b15e-48ad-bc47-24b7c2411d65/SR023+Saltire+at+sunset.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/saltire-at-sunset",
+      "active": true
+    },
+    {
+      "photo_id": "AB006",
+      "title": "Emergence",
+      "recommendation_text": "Emergence captures the quiet wonder of a young fern unfurling towards the light. Its delicate spirals and fresh green forms express the renewing energy of Wood, evoking growth, creativity and new beginnings in studies, living rooms and nature-inspired spaces.",
+      "primary_element": "Wood",
+      "secondary_element": "Earth",
+      "feng_shui_score": 9.3,
+      "rooms": {
+        "Living Room": 9,
+        "Dining Room": 8,
+        "Kitchen": 8,
+        "Bedroom": 8,
+        "Child's Room / Nursery": 8,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 10,
+        "Meditation / Yoga Room": 9,
+        "Office": 9,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 8,
+        "Hotel / Hospitality Space": 8
+      },
+      "benefits": {
+        "Calm & Relaxation": 8,
+        "Love & Relationships": 8,
+        "Wealth & Prosperity": 8,
+        "Health & Wellbeing": 9,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 8,
+        "Creativity & Inspiration": 10,
+        "Focus & Clarity": 8,
+        "Growth & Renewal": 10
+      },
+      "atmosphere": [
+        "Calm",
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Refreshing",
+        "Contemplative"
+      ],
+      "bagua_areas": [
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/186a3988-d868-42f8-adb2-c2dc39f15266/AB006+-+emergence.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/emergence",
+      "active": true
+    },
+    {
+      "photo_id": "AB011",
+      "title": "Stillness in Green",
+      "recommendation_text": "Stillness in Green captures the quiet elegance of a single blade of grass rising against a softly blurred background of green and amber. Its minimalist composition expresses the gentle vitality of Wood, evoking renewal, tranquillity and natural harmony in living rooms, studies and peaceful interiors.",
+      "primary_element": "Wood",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 7,
+        "Kitchen": 7,
+        "Bedroom": 10,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 7,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 10,
+        "Office": 7,
+        "Boardroom": 7,
+        "Meeting Room": 7,
+        "Reception / Waiting Area": 7,
+        "Hotel / Hospitality Space": 7
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 7,
+        "Wealth & Prosperity": 7,
+        "Health & Wellbeing": 9,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 10,
+        "Focus & Clarity": 7,
+        "Growth & Renewal": 9
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Uplifting",
+        "Natural",
+        "Restful"
+      ],
+      "bagua_areas": [
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/7e5a6eff-92da-4dff-b284-a0001f13f848/AB011+-+Stillness+in+Green.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/stillness-in-green",
+      "active": true
+    },
+    {
+      "photo_id": "AB013",
+      "title": "Cathedral of Branches",
+      "recommendation_text": "Cathedral of Branches captures the soaring beauty of winter trees reaching towards a pale blue sky. Their intricate, interwoven branches express the strength and vitality of Wood, evoking growth, inspiration and connection in living rooms, studies and creative spaces.",
+      "primary_element": "Wood",
+      "secondary_element": "Water",
+      "feng_shui_score": 9.5,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 7,
+        "Kitchen": 7,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 7,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 10,
+        "Meditation / Yoga Room": 9,
+        "Office": 10,
+        "Boardroom": 7,
+        "Meeting Room": 7,
+        "Reception / Waiting Area": 7,
+        "Hotel / Hospitality Space": 7
+      },
+      "benefits": {
+        "Calm & Relaxation": 8,
+        "Love & Relationships": 7,
+        "Wealth & Prosperity": 7,
+        "Health & Wellbeing": 9,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 10,
+        "Focus & Clarity": 7,
+        "Growth & Renewal": 10
+      },
+      "atmosphere": [
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Contemplative",
+        "Dramatic"
+      ],
+      "bagua_areas": [
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/ef46c657-c9fd-4e6c-afc4-674700ac81a8/AB013+Cathedral+of+Branches.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/cathedral-of-branches",
+      "active": true
+    },
+    {
+      "photo_id": "AB018",
+      "title": "Forest in Gold",
+      "recommendation_text": "Forest in Gold captures the radiant beauty of woodland bathed in golden light. Its rich colours and flourishing natural forms express the vitality of Wood, evoking growth, abundance and renewal while creating an uplifting, inspiring atmosphere for living rooms, studies and nature-inspired interiors.",
+      "primary_element": "Wood",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.5,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 7,
+        "Kitchen": 7,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 7,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 10,
+        "Meditation / Yoga Room": 7,
+        "Office": 10,
+        "Boardroom": 7,
+        "Meeting Room": 7,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 7
+      },
+      "benefits": {
+        "Calm & Relaxation": 8,
+        "Love & Relationships": 7,
+        "Wealth & Prosperity": 7,
+        "Health & Wellbeing": 9,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 10,
+        "Focus & Clarity": 7,
+        "Growth & Renewal": 10
+      },
+      "atmosphere": [
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm"
+      ],
+      "bagua_areas": [
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/efd390b3-12c3-4601-890d-48c85358629c/AB018+Forest+in+gold.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/forest-in-gold",
       "active": true
     }
   ]
