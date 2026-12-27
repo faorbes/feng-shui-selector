@@ -1,12 +1,15 @@
 {
+  "schema_version": "1.0",
+  "data_status": "OneNote-derived editorial assessments; some classifications and URLs remain provisional. Review before publication.",
+  "score_scale": "1–10; higher is a stronger match",
   "photographs": [
     {
       "photo_id": "AB025",
       "title": "Circles of Balance",
+      "recommendation_text": "Delicate circles of ice spread across Reykjavík's frozen waters, creating an elegant interplay of movement and stillness. Nature's geometry evokes balance, clarity and quiet contemplation.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Delicate circles of ice spread across Reykjavík's frozen waters, creating an elegant interplay of movement and stillness. Nature's geometry evokes balance, clarity and quiet contemplation.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 7,
@@ -33,9 +36,7 @@
         "Energy & Motivation": 7,
         "Creativity & Inspiration": 7,
         "Focus & Clarity": 10,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -43,7 +44,10 @@
         "Contemplative",
         "Ordered"
       ],
-      "bagua_areas": "North: Career & Life Path; East/Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East/Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/43bccbc0-c207-4180-98ad-a8d390b0be8c/AB025+Circles+of+balance.jpg?format=1000w",
       "product_url": "https://fotosbyfaj.com/store/p/circles-of-balance",
       "active": true
@@ -51,10 +55,10 @@
     {
       "photo_id": "AB026",
       "title": "Wisdom in Blue",
+      "recommendation_text": "Luminous blue icebergs drift across Iceland's tranquil glacial waters. A peaceful composition that evokes stillness, reflection and harmony, bringing a soothing presence to restful interiors.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Luminous blue icebergs drift across Iceland's tranquil glacial waters. A peaceful composition that evokes stillness, reflection and harmony, bringing a soothing presence to restful interiors.",
       "rooms": {
         "Living Room": 7,
         "Dining Room": 7,
@@ -81,9 +85,7 @@
         "Energy & Motivation": 7,
         "Creativity & Inspiration": 7,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -91,7 +93,10 @@
         "Natural",
         "Restful"
       ],
-      "bagua_areas": "North: Career & Life Path; East/Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East/Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/1792cb65-b9da-46b0-9b96-742386d22004/AB025+Wisdom+in+blue.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/wisdom-in-blue",
       "active": true
@@ -99,10 +104,10 @@
     {
       "photo_id": "AB027",
       "title": "Water Finds a Way",
+      "recommendation_text": "Turquoise waters surge through Iceland's ancient volcanic landscape, carving a path between rock and snow. A powerful expression of resilience, adaptability and nature's unstoppable energy.",
       "primary_element": "Water",
       "secondary_element": "Earth",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Turquoise waters surge through Iceland's ancient volcanic landscape, carving a path between rock and snow. A powerful expression of resilience, adaptability and nature's unstoppable energy.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 7,
@@ -129,9 +134,7 @@
         "Energy & Motivation": 10,
         "Creativity & Inspiration": 7,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 9,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 10
+        "Growth & Renewal": 9
       },
       "atmosphere": [
         "Inspiring",
@@ -139,7 +142,10 @@
         "Dynamic",
         "Refreshing"
       ],
-      "bagua_areas": "North: Career & Life Path; East/Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East/Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/90694f0b-1bbe-450c-830e-ae58cf39f18a/AB027+Water+finds+a+way.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/water-finds-a-way",
       "active": true
@@ -147,10 +153,10 @@
     {
       "photo_id": "AB028",
       "title": "The Shape of Flow",
+      "recommendation_text": "A graceful ribbon of water falls through light and shadow, transforming an everyday moment into an elegant abstract composition. A celebration of simplicity, movement and natural harmony.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "A graceful ribbon of water falls through light and shadow, transforming an everyday moment into an elegant abstract composition. A celebration of simplicity, movement and natural harmony.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 7,
@@ -177,9 +183,7 @@
         "Energy & Motivation": 7,
         "Creativity & Inspiration": 7,
         "Focus & Clarity": 10,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 10
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -187,7 +191,10 @@
         "Refreshing",
         "Contemplative"
       ],
-      "bagua_areas": "North: Career & Life Path; East/Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East/Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/5d570359-93a4-46d0-92ff-a26af55ea70f/AB028+The+shape+of+flow.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/the-shape-of-flow",
       "active": true
@@ -195,10 +202,10 @@
     {
       "photo_id": "AB040",
       "title": "Liquid Momentum",
+      "recommendation_text": "Sweeping blue and silver currents transform Hampshire's River Itchen into an abstract celebration of movement. Flowing patterns evoke vitality, adaptability and the endless possibilities of change.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Sweeping blue and silver currents transform Hampshire's River Itchen into an abstract celebration of movement. Flowing patterns evoke vitality, adaptability and the endless possibilities of change.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 7,
@@ -225,9 +232,7 @@
         "Energy & Motivation": 10,
         "Creativity & Inspiration": 9,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 10
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Dynamic",
@@ -236,7 +241,10 @@
         "Inspiring",
         "Contemplative"
       ],
-      "bagua_areas": "North: Career & Life Path; East/Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East/Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/9ccf92ea-9025-4a44-a9bd-a81dccf0f24c/AB040+Liquid+momentum.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/liquid-momentum",
       "active": true
@@ -244,10 +252,10 @@
     {
       "photo_id": "AB041",
       "title": "Tidal Guardians",
+      "recommendation_text": "Weathered wooden posts stand steadfast against the gentle movement of coastal waters. A tranquil composition celebrating resilience, adaptability and the quiet strength found in nature's changing rhythms.",
       "primary_element": "Water",
       "secondary_element": "Wood",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Weathered wooden posts stand steadfast against the gentle movement of coastal waters. A tranquil composition celebrating resilience, adaptability and the quiet strength found in nature's changing rhythms.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 8,
@@ -274,9 +282,7 @@
         "Energy & Motivation": 6,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 8,
-        "Growth & Renewal": 9,
-        "Stability & Grounding": 9,
-        "Flow & Opportunity": 10
+        "Growth & Renewal": 9
       },
       "atmosphere": [
         "Calm",
@@ -290,7 +296,11 @@
         "Grounding",
         "Ordered"
       ],
-      "bagua_areas": "North: Career; East: Family & Health; Southeast: Wealth & Prosperity",
+      "bagua_areas": [
+        "North: Career",
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/b7b98123-0125-4dee-a511-3ffb6b188eda/AB041+Tidal+guardians.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/tidal-guardians",
       "active": true
@@ -298,10 +308,10 @@
     {
       "photo_id": "AB077",
       "title": "The Art of Flow",
+      "recommendation_text": "Sweeping ribbons of silver, blue and gold dance across flowing water, creating an elegant abstract composition. A captivating celebration of movement, natural harmony and effortless change.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Sweeping ribbons of silver, blue and gold dance across flowing water, creating an elegant abstract composition. A captivating celebration of movement, natural harmony and effortless change.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 8,
@@ -328,9 +338,7 @@
         "Energy & Motivation": 7,
         "Creativity & Inspiration": 9,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 8,
-        "Stability & Grounding": 6,
-        "Flow & Opportunity": 10
+        "Growth & Renewal": 8
       },
       "atmosphere": [
         "Calm",
@@ -343,7 +351,11 @@
         "Contemplative",
         "Ordered"
       ],
-      "bagua_areas": "North: Career; East: Family & Health; Southeast: Wealth & Prosperity",
+      "bagua_areas": [
+        "North: Career",
+        "East: Family & Health",
+        "Southeast: Wealth & Prosperity"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/549e71b4-4523-469f-ac68-690f5b0d2fe5/AB077+The+art+of+flow.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/the-art-of-flow",
       "active": true
@@ -351,10 +363,10 @@
     {
       "photo_id": "AB079",
       "title": "Dancing Water",
+      "recommendation_text": "Sparkling droplets dance against a soft blue background, creating a graceful celebration of movement and light. A refreshing composition that evokes vitality, renewal and joyful energy.",
       "primary_element": "Water",
       "secondary_element": "Metal",
-      "feng_shui_score": 9,
-      "recommendation_text": "Sparkling droplets dance against a soft blue background, creating a graceful celebration of movement and light. A refreshing composition that evokes vitality, renewal and joyful energy.",
+      "feng_shui_score": 9.0,
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -381,9 +393,7 @@
         "Energy & Motivation": 9,
         "Creativity & Inspiration": 9,
         "Focus & Clarity": 8,
-        "Growth & Renewal": 9,
-        "Stability & Grounding": 4,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 9
       },
       "atmosphere": [
         "Uplifting",
@@ -392,7 +402,11 @@
         "Dynamic",
         "Refreshing"
       ],
-      "bagua_areas": "North: Career; East: Family & Health; Southeast: Prosperity supporting",
+      "bagua_areas": [
+        "North: Career",
+        "East: Family & Health",
+        "Southeast: Prosperity supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/15619bd2-e60c-41cc-b504-1dd211b6a3f9/AB079+Dancing+waters.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/dancing-water",
       "active": true
@@ -400,10 +414,10 @@
     {
       "photo_id": "BW018",
       "title": "Edge of Stillness",
+      "recommendation_text": "Pale waves sweep across Iceland's black volcanic shore beneath distant snowy cliffs. A striking monochrome composition evoking tranquillity, reflection and the timeless balance between movement and stillness.",
       "primary_element": "Water",
       "secondary_element": "Earth",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Pale waves sweep across Iceland's black volcanic shore beneath distant snowy cliffs. A striking monochrome composition evoking tranquillity, reflection and the timeless balance between movement and stillness.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -430,9 +444,7 @@
         "Energy & Motivation": 5,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 8,
-        "Stability & Grounding": 9,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 8
       },
       "atmosphere": [
         "Calm",
@@ -442,7 +454,10 @@
         "Contemplative",
         "Grounding"
       ],
-      "bagua_areas": "North: Career; East and Southeast supporting",
+      "bagua_areas": [
+        "North: Career",
+        "East and Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/aff81553-fce8-4130-a503-2740b6b05ada/BW018+Edge+of+stillness.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/edge-of-stillness",
       "active": true
@@ -450,10 +465,10 @@
     {
       "photo_id": "BW010",
       "title": "Into the Mist",
+      "recommendation_text": "Traditional fishing boats rest upon tranquil Thai waters, their silhouettes fading into the mist. A timeless composition evoking stillness, patience and the quiet promise of new possibilities.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Traditional fishing boats rest upon tranquil Thai waters, their silhouettes fading into the mist. A timeless composition evoking stillness, patience and the quiet promise of new possibilities.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -480,9 +495,7 @@
         "Energy & Motivation": 5,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 8,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 8,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -492,7 +505,10 @@
         "Contemplative",
         "Grounding"
       ],
-      "bagua_areas": "North: Career & Life Path; East and Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East and Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/329695cb-a120-45e2-a6e8-c372c5caaa6c/BW010+Into+the+mist.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/into-the-mist",
       "active": true
@@ -500,10 +516,10 @@
     {
       "photo_id": "CW018",
       "title": "Horizon Without Memory",
+      "recommendation_text": "A calm blue sea meets softly sculpted clouds along an almost invisible horizon. A spacious, tranquil composition evoking clarity, reflection and the quiet promise of new possibilities.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "A calm blue sea meets softly sculpted clouds along an almost invisible horizon. A spacious, tranquil composition evoking clarity, reflection and the quiet promise of new possibilities.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -530,9 +546,7 @@
         "Energy & Motivation": 5,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 8,
-        "Stability & Grounding": 5,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 8
       },
       "atmosphere": [
         "Calm",
@@ -544,7 +558,10 @@
         "Refreshing",
         "Contemplative"
       ],
-      "bagua_areas": "North: Career & Life Path; East and Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East and Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/25268da7-cea8-4f10-8e0c-bb493b8333ff/CW018+Horizon+without+memory.jpg?format=500w",
       "product_url": "https://fotosbyfaj.com/store/p/horizon-without-memory",
       "active": true
@@ -552,10 +569,10 @@
     {
       "photo_id": "MI007",
       "title": "Where Sea Meets Sky",
+      "recommendation_text": "A solitary fishing boat rests beneath an expansive, cloud-filled sky, surrounded by tranquil waters. A peaceful composition evoking patience, reflection and the quiet promise of new possibilities.",
       "primary_element": "Water",
       "secondary_element": "Wood",
       "feng_shui_score": 9.5,
-      "recommendation_text": "A solitary fishing boat rests beneath an expansive, cloud-filled sky, surrounded by tranquil waters. A peaceful composition evoking patience, reflection and the quiet promise of new possibilities.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -582,9 +599,7 @@
         "Energy & Motivation": 5,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 8,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 8
       },
       "atmosphere": [
         "Calm",
@@ -596,7 +611,10 @@
         "Refreshing",
         "Contemplative"
       ],
-      "bagua_areas": "North: Career & Life Path; East and Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East and Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/13de4663-6ca6-4fd7-b939-dc829b7656ba/MI007+Where+sea+meets+sky.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/where-sea-meets-sky",
       "active": true
@@ -604,10 +622,10 @@
     {
       "photo_id": "MI015",
       "title": "Endless Calm",
+      "recommendation_text": "Endless Calm captures a quiet sea beneath soft clouds, where the horizon nearly disappears. Its restrained monochrome tones evoke serenity, reflection and spaciousness, offering a gentle Water-element presence for interiors seeking tranquillity and balance.",
       "primary_element": "Water",
       "secondary_element": "Metal",
       "feng_shui_score": 9.5,
-      "recommendation_text": "Endless Calm captures a quiet sea beneath soft clouds, where the horizon nearly disappears. Its restrained monochrome tones evoke serenity, reflection and spaciousness, offering a gentle Water-element presence for interiors seeking tranquillity and balance.",
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -634,9 +652,7 @@
         "Energy & Motivation": 4,
         "Creativity & Inspiration": 7,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 7,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -648,7 +664,10 @@
         "Contemplative",
         "Ordered"
       ],
-      "bagua_areas": "North: Career & Life Path; East and Southeast secondary",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East and Southeast secondary"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/932c8eef-408e-4a56-946d-359f1d908b3b/MI015+Endless+calm.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/endless-calm",
       "active": true
@@ -656,10 +675,10 @@
     {
       "photo_id": "MI020",
       "title": "Lace on Water",
+      "recommendation_text": "Delicate, lace-like circles weave an intricate pattern across luminous blue water. An elegant abstract composition evoking balance, clarity and the quiet beauty of nature's geometry.",
       "primary_element": "Water",
       "secondary_element": "Metal",
-      "feng_shui_score": 9,
-      "recommendation_text": "Delicate, lace-like circles weave an intricate pattern across luminous blue water. An elegant abstract composition evoking balance, clarity and the quiet beauty of nature's geometry.",
+      "feng_shui_score": 9.0,
       "rooms": {
         "Living Room": 9,
         "Dining Room": 8,
@@ -686,9 +705,7 @@
         "Energy & Motivation": 6,
         "Creativity & Inspiration": 9,
         "Focus & Clarity": 10,
-        "Growth & Renewal": 7,
-        "Stability & Grounding": 6,
-        "Flow & Opportunity": 8
+        "Growth & Renewal": 7
       },
       "atmosphere": [
         "Calm",
@@ -700,7 +717,10 @@
         "Contemplative",
         "Ordered"
       ],
-      "bagua_areas": "North (Water); West and Northwest (Metal, secondary)",
+      "bagua_areas": [
+        "North (Water)",
+        "West and Northwest (Metal, secondary)"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/2f087024-d9be-48f3-ad73-08fc1b73ebde/MI020+Lace+on+water.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/lace-on-water",
       "active": true
@@ -708,10 +728,10 @@
     {
       "photo_id": "RE001",
       "title": "Stillness Between Shores",
+      "recommendation_text": "A wooded island rests within the tranquil waters of Loch Awe, its reflection creating a beautiful sense of symmetry. A peaceful composition evoking balance, renewal and harmony.",
       "primary_element": "Water",
       "secondary_element": "Wood",
       "feng_shui_score": 9.5,
-      "recommendation_text": "A wooded island rests within the tranquil waters of Loch Awe, its reflection creating a beautiful sense of symmetry. A peaceful composition evoking balance, renewal and harmony.",
       "rooms": {
         "Living Room": 10,
         "Dining Room": 8,
@@ -738,9 +758,7 @@
         "Energy & Motivation": 5,
         "Creativity & Inspiration": 8,
         "Focus & Clarity": 9,
-        "Growth & Renewal": 9,
-        "Stability & Grounding": 8,
-        "Flow & Opportunity": 9
+        "Growth & Renewal": 9
       },
       "atmosphere": [
         "Calm",
@@ -753,9 +771,283 @@
         "Contemplative",
         "Grounding"
       ],
-      "bagua_areas": "North: Career & Life Path; East and Southeast supporting",
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "East and Southeast supporting"
+      ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/f831346c-481c-4418-836c-65337d219b9a/RE001+Stillness+between+shores.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/stillness-between-shores",
+      "active": true
+    },
+    {
+      "photo_id": "RE010",
+      "title": "Evening Mirror",
+      "recommendation_text": "Evening Mirror combines the tranquillity of reflected water with the vibrant warmth of a tropical sunset. Its balance of stillness and colour creates an uplifting, inspiring atmosphere, making it particularly suited to living rooms, dining rooms and welcoming shared spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 9,
+        "Kitchen": 7,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 6,
+        "Home Office / Study": 8,
+        "Hallway / Entrance": 9,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 8,
+        "Meditation / Yoga Room": 7,
+        "Office": 8,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 8,
+        "Love & Relationships": 9,
+        "Wealth & Prosperity": 8,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 9,
+        "Creativity & Inspiration": 9,
+        "Focus & Clarity": 7,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Contemplative",
+        "Dramatic"
+      ],
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "South: Fame & Recognition (secondary, Fire)"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/3e7f6c0c-9603-442a-bbb3-e6a80890a210/RE010+Evening+mirror.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/evening-mirror",
+      "active": true
+    },
+    {
+      "photo_id": "RE012",
+      "title": "Highland Mirror",
+      "recommendation_text": "Highland Mirror captures the tranquillity of a moored boat reflected in still Highland waters. Its peaceful composition evokes clarity, contemplation and gentle opportunity, bringing a calming Water-element presence to living rooms, studies and spaces seeking quiet reflection.",
+      "primary_element": "Water",
+      "secondary_element": "Wood",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 9,
+        "Dining Room": 7,
+        "Kitchen": 5,
+        "Bedroom": 8,
+        "Child's Room / Nursery": 6,
+        "Home Office / Study": 9,
+        "Hallway / Entrance": 7,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 10,
+        "Office": 8,
+        "Boardroom": 6,
+        "Meeting Room": 7,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 7,
+        "Wealth & Prosperity": 8,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 10,
+        "Energy & Motivation": 3,
+        "Creativity & Inspiration": 7,
+        "Focus & Clarity": 9,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding",
+        "Ordered"
+      ],
+      "bagua_areas": [
+        "North: Career",
+        "East: Family/Growth",
+        "Southeast: Prosperity"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/f9eff3c1-18c6-45aa-810b-66eac853f523/RE012+Highland+mirror.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/highland-mirror",
+      "active": true
+    },
+    {
+      "photo_id": "RE014",
+      "title": "Silence of Blue",
+      "recommendation_text": "Silence of Blue captures the quiet beauty of luminous blue ice reflected in still water. Its cool tones and spacious composition evoke serenity, clarity and contemplation, bringing a calming Water-element presence to studies, offices and meditation spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Metal",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 8,
+        "Dining Room": 6,
+        "Kitchen": 5,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 5,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 7,
+        "Bathroom": 8,
+        "Conservatory / Garden Room": 7,
+        "Meditation / Yoga Room": 10,
+        "Office": 9,
+        "Boardroom": 8,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 8,
+        "Hotel / Hospitality Space": 8
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 5,
+        "Wealth & Prosperity": 7,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 4,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 10,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Inspiring",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Dramatic"
+      ],
+      "bagua_areas": [
+        "North: Career/Life Path",
+        "East: Growth"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/29ac711d-964d-41e6-9c30-0400bcbafc37/RE014+silence+of+blue.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/silence-of-blue",
+      "active": true
+    },
+    {
+      "photo_id": "RE016",
+      "title": "Woodland Mirror",
+      "recommendation_text": "Woodland Mirror captures the peaceful beauty of the River Itchen, where flourishing trees meet their reflections in still water. Combining the calming qualities of Water with the renewing energy of Wood, it evokes balance, growth and harmony in living rooms, studies and welcoming spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Wood",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 8,
+        "Kitchen": 7,
+        "Bedroom": 8,
+        "Child's Room / Nursery": 8,
+        "Home Office / Study": 9,
+        "Hallway / Entrance": 9,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 10,
+        "Meditation / Yoga Room": 9,
+        "Office": 8,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 9,
+        "Love & Relationships": 9,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 10,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 9,
+        "Focus & Clarity": 8,
+        "Growth & Renewal": 10
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding"
+      ],
+      "bagua_areas": [
+        "North",
+        "East",
+        "Southeast"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/8cb2bf55-7f4a-45dd-8b09-c64938fc4710/Woodland+mirror+-+Copy.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/woodland-mirror",
+      "active": true
+    },
+    {
+      "photo_id": "RE017",
+      "title": "Silent Stronghold",
+      "recommendation_text": "Silent Stronghold captures the timeless presence of Kilchurn Castle rising through Highland mist above the reflective waters of Loch Awe. Combining the tranquillity of Water with the grounding strength of ancient stone, it evokes resilience, contemplation and stability in studies, libraries and peaceful interiors.",
+      "primary_element": "Water",
+      "secondary_element": "Earth",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 9,
+        "Dining Room": 7,
+        "Kitchen": 5,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 8,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 9,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 8,
+        "Meditation / Yoga Room": 10,
+        "Office": 8,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 9,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 4,
+        "Creativity & Inspiration": 9,
+        "Focus & Clarity": 8,
+        "Growth & Renewal": 6
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding"
+      ],
+      "bagua_areas": [
+        "North: Career & Life Path",
+        "other sectors contextual"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/8e2e0885-b8fc-4765-92e7-4fc7af37824d/RE017+Silent+stronghold.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/silent-stronghold",
       "active": true
     }
   ]
