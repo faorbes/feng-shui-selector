@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "data_status": "OneNote-derived editorial assessments; some classifications and URLs remain provisional. Review before publication.",
+  "data_status": "Agreed editorial selector scores; SS013 thumbnail awaits verification.",
   "score_scale": "1–10; higher is a stronger match",
   "photographs": [
     {
@@ -1048,6 +1048,279 @@
       ],
       "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/8e2e0885-b8fc-4765-92e7-4fc7af37824d/RE017+Silent+stronghold.jpg?format=750w",
       "product_url": "https://fotosbyfaj.com/store/p/silent-stronghold",
+      "active": true
+    },
+    {
+      "photo_id": "RE018",
+      "title": "Still Waters, Deep Wisdom",
+      "recommendation_text": "Still Waters, Deep Wisdom captures the remarkable tranquillity of the Pass of Brander, where wooded Highland slopes are perfectly reflected in calm water. Combining the contemplative qualities of Water with the renewing energy of Wood, it evokes clarity, balance and quiet reflection in living rooms, studies and meditation spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Wood",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 8,
+        "Kitchen": 6,
+        "Bedroom": 8,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 10,
+        "Office": 9,
+        "Boardroom": 8,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 8,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 10,
+        "Energy & Motivation": 5,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 10,
+        "Growth & Renewal": 9
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Inspiring",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding",
+        "Ordered"
+      ],
+      "bagua_areas": [
+        "North",
+        "East",
+        "Southeast"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/57b771d6-7859-45b9-92f3-d242dc65e3b9/RE018+Still+waters%2C+deep+wisdom.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/still-waters-deep-wisdom",
+      "active": true
+    },
+    {
+      "photo_id": "RE019",
+      "title": "Lines of Opportunity",
+      "recommendation_text": "Lines of Opportunity captures the elegant geometry of crossing mooring ropes reflected in tranquil blue water. Its interplay of lines and reflections evokes clarity, connection and purposeful direction, bringing a contemplative Water-element presence to home offices, studies and welcoming professional spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Metal",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 9,
+        "Dining Room": 7,
+        "Kitchen": 5,
+        "Bedroom": 7,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 10,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 8,
+        "Office": 10,
+        "Boardroom": 9,
+        "Meeting Room": 9,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 9,
+        "Love & Relationships": 8,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 5,
+        "Creativity & Inspiration": 9,
+        "Focus & Clarity": 10,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Inspiring",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding",
+        "Ordered"
+      ],
+      "bagua_areas": [
+        "North",
+        "Southeast"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/01612076-aa96-416d-bf89-12094e962743/RE019+Lines+of+opportunity.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/lines-of-opportunity",
+      "active": true
+    },
+    {
+      "photo_id": "RE023",
+      "title": "Reflected Grace",
+      "recommendation_text": "Reflected Grace captures the quiet elegance of a white swan gliding across tranquil green water, its reflection creating a beautiful sense of symmetry. Combining the calming qualities of Water with the renewing influence of Wood, it evokes serenity, harmony and emotional balance in bedrooms, living rooms and meditation spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Wood",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 8,
+        "Kitchen": 7,
+        "Bedroom": 10,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 8,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 9,
+        "Meditation / Yoga Room": 10,
+        "Office": 7,
+        "Boardroom": 6,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 9
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 9,
+        "Wealth & Prosperity": 9,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 10,
+        "Energy & Motivation": 5,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 10,
+        "Growth & Renewal": 9
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Inspiring",
+        "Natural",
+        "Restful",
+        "Refreshing",
+        "Contemplative",
+        "Grounding",
+        "Ordered"
+      ],
+      "bagua_areas": [
+        "North",
+        "East",
+        "Southeast"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/db1cd617-0307-4c9f-880c-e2f2bbc2b625/RE023+Reflected+grace.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/reflected-grace",
+      "active": true
+    },
+    {
+      "photo_id": "SS006",
+      "title": "The Quiet Mooring",
+      "recommendation_text": "The Quiet Mooring captures the peaceful beauty of boats resting upon tranquil water, their reflections illuminated by the golden warmth of evening light. Combining the calming qualities of Water with the gentle vitality of Fire, it evokes serenity, reassurance and quiet contentment in living rooms, bedrooms and reading spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 9,
+        "Kitchen": 6,
+        "Bedroom": 9,
+        "Child's Room / Nursery": 7,
+        "Home Office / Study": 9,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 8,
+        "Meditation / Yoga Room": 9,
+        "Office": 8,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 10
+      },
+      "benefits": {
+        "Calm & Relaxation": 10,
+        "Love & Relationships": 9,
+        "Wealth & Prosperity": 8,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 6,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 9,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Uplifting",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Contemplative",
+        "Grounding"
+      ],
+      "bagua_areas": [
+        "North",
+        "East",
+        "Southeast"
+      ],
+      "thumbnail_url": "https://images.squarespace-cdn.com/content/v1/5a7c8b1d9f8dcecc5b317384/89e9e34c-57a7-42ae-9416-e97913a7e322/SS006+The+quiet+mooring.jpg?format=750w",
+      "product_url": "https://fotosbyfaj.com/store/p/the-quiet-mooring",
+      "active": true
+    },
+    {
+      "photo_id": "SS013",
+      "title": "Evening Silence Carsaig Bay",
+      "recommendation_text": "Evening Silence, Carsaig Bay captures the peaceful beauty of boats resting upon golden waters beneath the warmth of a fading sunset. Combining the tranquillity of Water with the gentle vitality of Fire, it evokes reassurance, balance and quiet optimism in living rooms, reception areas and meditation spaces.",
+      "primary_element": "Water",
+      "secondary_element": "Fire",
+      "feng_shui_score": 9.0,
+      "rooms": {
+        "Living Room": 10,
+        "Dining Room": 9,
+        "Kitchen": 7,
+        "Bedroom": 8,
+        "Child's Room / Nursery": 5,
+        "Home Office / Study": 9,
+        "Hallway / Entrance": 8,
+        "Bathroom": 7,
+        "Conservatory / Garden Room": 8,
+        "Meditation / Yoga Room": 9,
+        "Office": 8,
+        "Boardroom": 7,
+        "Meeting Room": 8,
+        "Reception / Waiting Area": 9,
+        "Hotel / Hospitality Space": 10
+      },
+      "benefits": {
+        "Calm & Relaxation": 9,
+        "Love & Relationships": 8,
+        "Wealth & Prosperity": 8,
+        "Health & Wellbeing": 8,
+        "Balance & Harmony": 9,
+        "Energy & Motivation": 7,
+        "Creativity & Inspiration": 8,
+        "Focus & Clarity": 9,
+        "Growth & Renewal": 7
+      },
+      "atmosphere": [
+        "Calm",
+        "Serene",
+        "Uplifting",
+        "Inspiring",
+        "Natural",
+        "Warm",
+        "Restful",
+        "Contemplative",
+        "Dramatic"
+      ],
+      "bagua_areas": [
+        "North",
+        "Southeast",
+        "East"
+      ],
+      "thumbnail_url": "",
+      "product_url": "https://fotosbyfaj.com/store/p/evening-silence-carsaig-bay",
       "active": true
     }
   ]
